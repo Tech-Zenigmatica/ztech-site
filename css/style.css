@@ -8,6 +8,8 @@ a {
 }
 h1 {
   color: #F97316;
+  position: sticky;
+  top: 0;
 }
 footer {
   color: #A3A3A3;
