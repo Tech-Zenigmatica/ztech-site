@@ -1,3 +1,7 @@
 # ztech-site
 
 The website of the Tech Zenigmatica team.
+
+## Run it
+
+Open index.html in your browser. No build step needed.
