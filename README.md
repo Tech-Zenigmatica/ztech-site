@@ -10,3 +10,7 @@ Open index.html in your browser. No build step needed.
 
 - A page for every course
 - A blog
+
+## Contact
+
+Write to us at hello@zenigmatica.tech.
