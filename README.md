@@ -10,6 +10,7 @@ Open index.html in your browser. No build step needed.
 
 - A page for every course
 - A blog
+- A glossary of Git words
 
 ## Contact
 
