@@ -16,6 +16,8 @@ Open index.html in your browser. No build step needed.
 
 Our GitLab: https://gitlab.tech-zenigmatica.com/ztech/ztech-site
 
+Get a copy: git clone git@gitlab.tech-zenigmatica.com:ztech/ztech-site.git
+
 ## Contact
 
 Write to us at hello@zenigmatica.tech.
