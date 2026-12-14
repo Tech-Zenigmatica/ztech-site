@@ -34,3 +34,5 @@ git clone git@gitlab.tech-zenigmatica.com:ztech/ztech-site.git
 ## Contact
 
 Write to us at hello@zenigmatica.tech, or open an issue on [our GitLab project](https://gitlab.tech-zenigmatica.com/ztech/ztech-site).
+
+Our courses: https://courses.tech-zenigmatica.com
