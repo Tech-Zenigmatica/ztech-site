@@ -31,6 +31,12 @@ git clone git@gitlab.tech-zenigmatica.com:ztech/ztech-site.git
 - [x] A blog
 - [x] A glossary of Git words
 
+## How to contribute
+
+1. Make a branch: `git switch -c feature/your-change`
+2. Commit your change and push the branch.
+3. Open a merge request on GitLab.
+
 ## Contact
 
 Write to us at hello@zenigmatica.tech, or open an issue on [our GitLab project](https://gitlab.tech-zenigmatica.com/ztech/ztech-site).
